@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-11-17T05:04:20+00:00",
-  "latest_market_date": "2026-11-16",
+  "generated_at_utc": "2026-12-01T11:45:14+00:00",
+  "latest_market_date": "2026-11-30",
   "historical_weeks_requested": 104,
   "historical_weeks_evaluated": 104,
   "starting_dollars_per_strategy": 100.0,
   "cost_basis_points": 5,
   "full_ml_enabled": true,
-  "forecasts_scored": 27,
-  "forecasts_pending": 18,
+  "forecasts_scored": 45,
+  "forecasts_pending": 9,
   "source": "GitHub Actions scheduled independent research replay",
   "disclaimer": "Public virtual research results, not actual Streamlit sessions or real trades."
 }
